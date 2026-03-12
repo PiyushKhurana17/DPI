@@ -1,0 +1,30 @@
+{
+  "canisters": {
+    "internet_identity": {
+      "type": "pull",
+      "id": "rdmx6-jaaaa-aaaaa-aaadq-cai"
+    },
+    "DPI_backend": {
+      "main": "src/DPI_backend/main.mo",
+      "type": "motoko"
+    },
+    "DPI_frontend": {
+      "dependencies": [
+        "DPI_backend"
+      ],
+      "source": [
+        "src/DPI_frontend/dist"
+      ],
+      "type": "assets",
+      "workspace": "DPI_frontend"
+    }
+  },
+  "defaults": {
+    "build": {
+      "args": "",
+      "packtool": ""
+    }
+  },
+  "output_env_file": ".env",
+  "version": 1
+}
